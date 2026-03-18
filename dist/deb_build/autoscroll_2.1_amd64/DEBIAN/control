@@ -1,0 +1,12 @@
+Package: autoscroll
+Version: 2.1
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Harsh Vardhan Chopra <@HVCREALM>
+Description: Auto-scroll tool for any browser — by @HVCREALM
+ AutoScroll simulates mouse-wheel scroll input so it works on any
+ website that blocks arrow keys or middle-click scroll (e.g. Snapchat Web).
+ Supports global hotkeys, customisable speed/direction, laptop presets,
+ and auto-stops when you move your mouse.
+Homepage: https://github.com/HVCREALM/AutoScroll

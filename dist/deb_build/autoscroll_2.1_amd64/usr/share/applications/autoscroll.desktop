@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=AutoScroll
+Comment=Auto-scroll tool for any browser — by @HVCREALM
+Exec=/usr/local/bin/AutoScroll
+Icon=input-mouse
+Terminal=false
+Type=Application
+Categories=Utility;Accessibility;
+Keywords=scroll;autoscroll;snapchat;browser;hvcrealm;
